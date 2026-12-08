@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Five brands for Tano</title>
+<meta name="claude:search" content="A one-page pitch listing five UK consumer brands that would suit a creator advertising platform, each with a one-line reason and the existing customer it resembles. Dark warm page with a rainbow edge, brand cards, a row of outreach results and contact links. Similar to a sales prospect list or speculative job application.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@350;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident, short, a seller showing the work before asking for the job.
+   IDEA: a prospect list a creator strategist would hand to the sales team.
+   PICTURE: five brand cards, each tied to a Tano customer it looks like.
+   COLOUR and TYPE: Tano's warm near-black and off-white with its rainbow edge; Inter Tight standing in for ABC Whyte.
+   LAYOUT: header, cards grid, proof row, contacts. About 1.5 screens. */
+:root{color-scheme:light dark;--bg:light-dark(#fbf9f5,#1a1815);--card:light-dark(#ffffff,#24211e);--ink:light-dark(#1d1b19,#fbf9f5);--mute:light-dark(#6b655d,#a8a198);--line:light-dark(#e7e2d9,#36322d);--pill:light-dark(#f1ede6,#2e2a26)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:350 16px/1.55 "Inter Tight",ui-sans-serif,system-ui,sans-serif;letter-spacing:-.2px;overflow-x:clip}
+.edge{height:4px;background:linear-gradient(90deg,#ff5fa2,#b46cff,#5b8cff,#3fd6b0,#ffd34d,#ff8a3d)}
+.wrap{max-width:1080px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,16px)}
+.top{display:flex;align-items:center;gap:10px;color:var(--mute);font-size:14px;flex-wrap:wrap}
+.top svg{width:22px;height:22px}
+.top b{color:var(--ink);font-weight:500;font-size:18px;letter-spacing:-.4px}
+h1{font-weight:500;font-size:clamp(34px,5.4vw,52px);line-height:1.05;letter-spacing:-1.6px;margin:28px 0 14px;text-wrap:balance;max-width:16ch}
+.intro{font-size:17px;color:var(--mute);max-width:62ch;margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin:36px 0 0;padding:0;list-style:none}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px 22px;display:flex;flex-direction:column;gap:10px}
+.card h2{margin:0;font-weight:500;font-size:22px;letter-spacing:-.6px;line-height:1.15}
+.cat{font-size:14px;color:var(--mute)}
+.card p{margin:0}
+.like{margin-top:auto;align-self:flex-start;background:var(--pill);border-radius:999px;padding:4px 12px;font-size:13px;color:var(--mute)}
+.like b{color:var(--ink);font-weight:500}
+.ask{background:var(--ink);color:var(--bg);border-color:transparent;justify-content:center}
+.ask p{font-size:17px}
+.proof{margin-top:44px;border-top:1px solid var(--line);padding-top:28px}
+.proof h3,.contact h3{margin:0 0 14px;font-weight:500;font-size:22px;letter-spacing:-.6px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.stat{border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.stat strong{display:block;font-weight:500;font-size:clamp(28px,4vw,40px);letter-spacing:-1.2px;line-height:1.1}
+.stat span{font-size:14px;color:var(--mute)}
+.note{color:var(--mute);margin:14px 0 0;max-width:66ch}
+.contact{margin-top:40px;display:flex;flex-wrap:wrap;gap:20px 40px;align-items:flex-end;justify-content:space-between}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:400;white-space:nowrap}
+.links a.p{background:var(--ink);color:var(--bg);border-color:transparent}
+.links a:focus-visible{outline:2px solid #b46cff;outline-offset:2px}
+.sign{font-weight:500;font-size:18px}
+.sign small{display:block;color:var(--mute);font-weight:350;font-size:14px}
+@media(max-width:600px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<div class="edge"></div>
+<main class="wrap">
+  <div class="top">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff5fa2"/><stop offset="1" stop-color="#8f6cff"/></linearGradient></defs><path fill="url(#g)" d="M12 1.5l2.6 6.4 6.9.5-5.3 4.4 1.7 6.7L12 15.8l-5.9 3.7 1.7-6.7L2.5 8.4l6.9-.5z"/></svg>
+    <b>For Will and Sagar at Tano</b><span>from Calvin Leo</span>
+  </div>
+
+  <h1>Five UK brands that look like your next case study</h1>
+  <p class="intro">Congratulations on the $4M. You've proved the model with Wild, Bloom &amp; Wild, Skin+Me and HelloFresh. Here are five UK brands with the same shape, and why each one fits.</p>
+
+  <ul class="grid" id="brands"></ul>
+
+  <section class="proof">
+    <h3>Why I can open these doors</h3>
+    <div class="stats">
+      <div class="stat"><strong>170</strong><span>cold businesses contacted</span></div>
+      <div class="stat"><strong>37</strong><span>replies</span></div>
+      <div class="stat"><strong>10</strong><span>paying clients</span></div>
+      <div class="stat"><strong>2</strong><span>months, start to finish</span></div>
+    </div>
+    <p class="note">That's Frontman, the AI receptionist I built and sold myself. I'd bring the same outbound work to Tano's brand side.</p>
+  </section>
+
+  <section class="contact">
+    <div>
+      <h3>I'd love to take fifteen minutes of your time, whenever works best for you.</h3>
+      <div class="links">
+        <a class="p" href="mailto:calvinleo663@gmail.com">calvinleo663@gmail.com</a>
+        <a href="tel:07438654126">07438 654126</a>
+        <a href="https://calvinportfoli0.netlify.app/">calvinportfoli0.netlify.app</a>
+        <a href="https://yourfrontman.com/">yourfrontman.com</a>
+      </div>
+    </div>
+    <div class="sign">Calvin Leo<small>London</small></div>
+  </section>
+</main>
+<script>
+{
+const brands=[
+ {n:"Grind",c:"Coffee, pods and refill tins",r:"It sells subscriptions to people at home, like HelloFresh, and every morning-routine creator is a natural fit.",l:"HelloFresh"},
+ {n:"TRIP",c:"CBD and functional drinks",r:"It's sold in supermarkets and online, so it needs thousands of micro-creators with tracked codes, which is exactly what Tano runs.",l:"Wild"},
+ {n:"Lick",c:"Paint and wallpaper",r:"Before-and-after room makeovers are native creator content, and every whitelisted reel doubles as a paid ad.",l:"Bloom & Wild"},
+ {n:"Heights",c:"Brain-health supplements",r:"It's a subscription supplement like IM8, where trust from real creators drives the repeat orders.",l:"IM8"},
+ {n:"Papier",c:"Personalised stationery and gifts",r:"Its sales spike at Christmas, Valentine's and Mother's Day, so it needs a lot of creators switched on fast.",l:"Bloom & Wild"}
+];
+const esc=s=>s.replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+document.getElementById('brands').innerHTML=brands.map(b=>`<li class="card"><h2>${esc(b.n)}</h2><span class="cat">${esc(b.c)}</span><p>${esc(b.r)}</p><span class="like">Looks like <b>${esc(b.l)}</b></span></li>`).join('')+`<li class="card ask"><p>I'd start on these five in my first week, then build the next fifty the same way.</p></li>`;
+}
+</script>
+</body>
+</html>
